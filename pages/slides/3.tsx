@@ -36,7 +36,7 @@ const cards: ({
   {
     title: 'Lapse',
     description:
-      'Track the time spent assembly hardware, using CAD, or coding via screen recording',
+      'Track the time spent assembling hardware, using CAD, or doing other activities via screen recording',
     image: lapseLogo,
 
     url: 'lapse.hackclub.com'
